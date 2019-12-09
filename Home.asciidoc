@@ -1,0 +1,3 @@
+Welcome to the ByteTCC-sample wiki!
+
+这里是ByteTCC的一个样例demo
